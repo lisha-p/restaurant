@@ -1,0 +1,6 @@
+{
+  "name": "AURUM",
+  "description": "An ultra-premium, cinematic digital flagship for AURUM — a world-class Michelin triple-star culinary dining experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

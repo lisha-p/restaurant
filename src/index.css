@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold-50: #fdfaf4;
+  --color-gold-100: #f6ebd2;
+  --color-gold-200: #edd7a6;
+  --color-gold-300: #deb86e;
+  --color-gold-400: #d19f44;
+  --color-gold-500: #C5A059; /* Brand signature gold from Bold Typography theme */
+  --color-gold-600: #a88344;
+  --color-gold-700: #88652f;
+  --color-gold-800: #684a1e;
+  --color-gold-900: #463011;
+  --color-gold-950: #1b1103;
+}
+
+/* Luxury visual style utilities */
+.text-shine {
+  background: linear-gradient(to right, #C5A059 20%, #ffffff 40%, #ffffff 60%, #C5A059 80%);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 8s linear infinite;
+}
+
+@keyframes shine {
+  0% { background-position: 200% center; }
+  100% { background-position: -200% center; }
+}
+
+/* Grain texture overlay */
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.025;
+  pointer-events: none;
+}
+
